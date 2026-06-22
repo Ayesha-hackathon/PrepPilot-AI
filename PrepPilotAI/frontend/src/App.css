@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  color: #2563eb;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+p {
+  text-align: center;
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.upload-box {
+  background: white;
+  padding: 40px;
+  margin-top: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.upload-box h2 {
+  color: #1f2937;
+}
+
+input[type="file"] {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  flex: 1;
+  min-width: 150px;
+}
+
+.content-card {
+  background: white;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  min-height: 500px;
+}
+
+.content-card h2 {
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.result-area {
+  text-align: left;
+  white-space: pre-wrap;
+  max-height: 600px;
+  overflow-y: auto;
+  line-height: 1.9;
+  color: #374151;
+  font-size: 16px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h3 {
+  margin: 0;
+  color: #2563eb;
+  font-size: 28px;
+}
+
+.stat-card p {
+  margin-top: 10px;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .tabs {
+    flex-direction: column;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
+.active-tab {
+  background: #1d4ed8 !important;
+  transform: scale(1.03);
+}
+
+.active-tab:hover {
+  background: #1d4ed8 !important;
+}
